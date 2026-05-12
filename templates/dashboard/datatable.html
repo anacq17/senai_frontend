@@ -12,7 +12,7 @@
   <tbody>
     {% for venda in vendas %}
     <tr>
-      <td>{{venda["mes"]}}</td>
+      <td>{{venda["mes1"]}}</td>
       <td>{{locale.currency(venda["total"], grouping=True, symbol=True)}}</td>
     </tr>
     {% endfor %}
